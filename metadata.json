@@ -1,0 +1,8 @@
+{
+  "name": "Workout Selection UI",
+  "description": "A modern treadmill or fitness equipment workout selection screen with dark mode UI, cards, and grid layout.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
